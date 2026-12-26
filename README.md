@@ -37,7 +37,7 @@ Objective-C++ ░░░░░░░░░░░░░░░░░░░░    0.
 | Project | Description | Stack | ★ | Last push |
 |---|---|---|--:|---|
 | **[liyab](https://github.com/andrei-borcea/liyab)** | 🔥 Run large open language models on your phone. A C++20 GGUF inference engine that streams models larger than RAM from flash, paces itself… | `C++` `edge-ai` `gguf` `inference-engine` | 16 | 1 month ago |
-| **[sn0wbite](https://github.com/andrei-borcea/sn0wbite)** | 🍎 sn0wbite — experimental reverse engineering project to boot watchOS on the OnePlus Watch 2. One bite is all it takes. Research only, not… | `C` | 9 | 1 month ago |
+| **[sn0wbite](https://github.com/andrei-borcea/sn0wbite)** | 🍎 sn0wbite — experimental reverse engineering project to boot watchOS on the OnePlus Watch 2. One bite is all it takes. Research only, not… | `C` | 9 | 2 months ago |
 | **[mymuaythai](https://github.com/andrei-borcea/mymuaythai)** | — |  |  | 1 month ago |
 | **[quasar-ui](https://github.com/andrei-borcea/quasar-ui)** | A modern, real-time dashboard for Apache Pulsar. Built with Nuxt 4, Vue 3, and Tailwind CSS. | `Vue` |  | 9 months ago |
 <!-- AUTO:featured:END -->
@@ -47,7 +47,7 @@ Objective-C++ ░░░░░░░░░░░░░░░░░░░░    0.
 <!-- AUTO:recent:START -->
 - **[mymuaythai](https://github.com/andrei-borcea/mymuaythai)** — Create README.md · _1 month ago_
 - **[liyab](https://github.com/andrei-borcea/liyab)** — README: the Mac measurements (prompts, decode, load, x86 kernels) with charts, the self-c… · _1 month ago_
-- **[sn0wbite](https://github.com/andrei-borcea/sn0wbite)** — kmod-sn0w: build chain works end-to-end; blocker is OPPO MODULE_SIG_PROTECT · _1 month ago_
+- **[sn0wbite](https://github.com/andrei-borcea/sn0wbite)** — kmod-sn0w: build chain works end-to-end; blocker is OPPO MODULE_SIG_PROTECT · _2 months ago_
 - **[quasar-ui](https://github.com/andrei-borcea/quasar-ui)** — Enhance API response handling in Pulsar route to improve JSON parsing. Implement fallback… · _9 months ago_
 - **[typescript-prisma-boilerplate](https://github.com/andrei-borcea/typescript-prisma-boilerplate)** — Second commit · _4 years ago_
 <!-- AUTO:recent:END -->
@@ -69,7 +69,7 @@ Objective-C++ ░░░░░░░░░░░░░░░░░░░░    0.
 
 | Project | Description | Stack | ★ | Last push |
 |---|---|---|--:|---|
-| **[sn0wbite](https://github.com/andrei-borcea/sn0wbite)** | 🍎 sn0wbite — experimental reverse engineering project to boot watchOS on the OnePlus Watch 2. One bite is all it takes. Research only, not… | `C` | 9 | 1 month ago |
+| **[sn0wbite](https://github.com/andrei-borcea/sn0wbite)** | 🍎 sn0wbite — experimental reverse engineering project to boot watchOS on the OnePlus Watch 2. One bite is all it takes. Research only, not… | `C` | 9 | 2 months ago |
 
 </details>
 
